@@ -36,9 +36,32 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
+import http.server
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Web Server</title>
+</head>
+<body>
+    <h1>Welcome to Python Web Server</h1>
+    <h2>TCP/IP Protocol Suite</h2>
+
+    <ul>
+        <li>HTTP - Hypertext Transfer Protocol</li>
+        <li>FTP - File Transfer Protocol</li>
+        <li>TCP - Transmission Control Protocol</li>
+        <li>IP - Internet Protocol</li>
+        <li>UDP - User Datagram Protocol</li>
+        <li>DNS - Domain Name System</li>
+        <li>SMTP - Simple Mail Transfer Protocol</li>
+    </ul>
+</body>
+</html>
 
 ## OUTPUT:
+<img width="1672" height="941" alt="Python Web Server Development Setup" src="https://github.com/user-attachments/assets/710b1fb3-02a5-4c1f-8035-d93b3b32fc63" />
+
 
 
 ## RESULT:
